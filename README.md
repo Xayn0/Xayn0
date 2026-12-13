@@ -13,6 +13,7 @@ then turning them into interactive tools you can poke at in the browser.
 
 | Project | What it is | Built with |
 |---|---|---|
+| [**promtier**](https://github.com/Xayn0/promtier) · [demo](https://promtier.vercel.app) | Turns rough German ideas into structured English LLM prompts through a short adaptive interview. Includes prompt-injection isolation, a safety eval harness and full CI | Python, FastAPI, Pydantic, React, Playwright |
 | [**mujoco-rl-3d**](https://github.com/Xayn0/mujoco-rl-3d) · [demo](https://xayn0.github.io/mujoco-rl-3d/) | 3D locomotion lab running DeepMind's MuJoCo physics engine as WebAssembly. Trains robots with ARS, sep-CMA-ES and OpenAI-ES in a Web Worker | TypeScript, MuJoCo WASM, Three.js, Vitest |
 | [**neural-lab-studio**](https://github.com/Xayn0/neural-lab-studio) · [demo](https://xayn0.github.io/neural-lab-studio/) | Interactive deep-learning labs: an MLP trained with hand-written backprop (checked against finite differences), optimizer races on loss surfaces, diffusion and flow matching, CNNs, Q-learning | TypeScript, React, Canvas/WebGL |
 | [**evobot-studio**](https://github.com/Xayn0/evobot-studio) · [demo](https://xayn0.github.io/evobot-studio/) | A 2D rigid-body physics engine written from scratch (sequential impulses, joints, friction), with neuroevolution teaching creatures to walk | TypeScript, React |
